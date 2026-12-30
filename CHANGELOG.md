@@ -7,7 +7,7 @@
 
 ## Vorversionen
 ```
-VERSION 2
+VERSION 0.9
 
 Verteilung unbekannter Karten
 - Nimmt ein Gegner den Pot, haben seine verdeckten Handkarten wahrscheinlich nichts Passendes.
@@ -40,7 +40,7 @@ Robustheit
 
 Tests: python test_engine.py
 
-VERSION 2.1 (Feinschliff)
+VERSION 0.9.1 (Feinschliff)
 - second_ply nutzt nur den uebergebenen Zufallsgenerator.
 - evaluate: Vorauswahl, dann Endrunde der besten 3; seconds ist eine harte Obergrenze.
   Mit seed ist die Simulationsmenge fest (150 je Sekunde) und das Ergebnis wiederholbar,
