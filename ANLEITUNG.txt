@@ -1,0 +1,45 @@
+JAMMERLAPPEN-ENGINE - ANLEITUNG
+
+INSTALLATION (einmalig)
+1. Auf python.org/downloads die neueste Python-3-Version herunterladen.
+2. Installieren. Windows: im ersten Fenster "Add python.exe to PATH" anhaken.
+3. Die zip-Datei entpacken (Windows: Rechtsklick > "Alle extrahieren").
+
+STARTEN
+Windows: Doppelklick auf START_Windows.bat
+Mac: Rechtsklick auf START_Mac.command > Öffnen.
+     Falls das nicht geht: Programm "Terminal" öffnen, "python3 " tippen (mit Leerzeichen),
+     app.py ins Fenster ziehen, Enter.
+
+SPIEL EINRICHTEN
+1. Zeile 1 bist du. Darunter die Mitspieler im Uhrzeigersinn.
+2. Bei jedem die 3 offenen Karten eintragen, z. B.: 3 11 WD
+3. Deine 3 Handkarten eintragen.
+4. Wer beginnt? Nummer der Zeile.
+5. WICHTIG: Aktionskarten in eurem Spiel einmal nachzählen und eintragen.
+
+WÄHREND DES SPIELS
+- Jeden Zug aller Spieler eintragen: "Wer legt?" prüfen, Anzahl wählen, Karte anklicken.
+- Nach deinem Zug: die gezogene(n) Karte(n) anklicken.
+- Kann jemand nicht legen oder nimmt freiwillig: "Nimmt den Pot auf".
+- Verdeckte Karte: anklicken, was aufgedeckt wurde, und Häkchen "blind" setzen.
+  Passt sie nicht, bekommt der Spieler automatisch den Pot.
+- Ohne Handkarten und nichts passt: die offene Karte anklicken, die mit dem Pot
+  aufgenommen wird (passiert automatisch).
+- Zwischenschmeißen: den Spieler bei "Wer legt?" wählen. Die Engine warnt dich, wenn DU kannst.
+  Trage das ein, BEVOR der nächste Zug eingetragen wird.
+- Tausch: "Tausch empfehlen", danach "Kartentausch eintragen" (auch für Gegner).
+- Vertippt? "Rückgängig".
+Die erste Empfehlung dauert einige Sekunden.
+
+GRENZEN
+- Die Prozentwerte sind Schätzungen aus simulierten Partien (Gegner spielen nach
+  einer einfachen Strategie). Ein Sieg ist nicht garantiert.
+- Gegnerkarten, die du nicht gesehen hast, werden zufällig angenommen.
+
+ANNAHMEN (Anleitung ist hier nicht eindeutig)
+- Verteilung der 12 Aktionskarten: DP 2, RW 3, AU 3, WD 2, NS 2 (änderbar).
+- Nach einer Aktionskarte gilt weiter die letzte Zahl (außer Neustart / Weg damit).
+- Aktionskarten unterbrechen ein Quartett.
+- Mehrere gleiche Aktionskarten zählen einzeln (2 x Aussetzen = 2 Spieler).
+- 4. Aktionskarte in Folge: Pot weg, ihr Spieler beginnt.
